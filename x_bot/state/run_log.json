@@ -1,18 +1,5 @@
 [
   {
-    "ts": "2026-06-11T22:50:03.518836+00:00",
-    "slot": "evening",
-    "topic": "faith",
-    "post_type": "faith",
-    "tags": [
-      "international_signal"
-    ],
-    "entry_link": null,
-    "brief_url": null,
-    "tweet_id": null,
-    "post": "I am choosing mercy with boundaries and truth with receipts."
-  },
-  {
     "ts": "2026-06-12T12:21:38.642810+00:00",
     "slot": "morning",
     "topic": null,
@@ -3449,5 +3436,19 @@
     "brief_url": null,
     "tweet_id": null,
     "post": "This is institutional behaviour on display — our weekly podcast on America. This week, the potential for bipartisanship in Washington Our weekly podcast on America. This week, the potential for bipartisanship in Washing… — truth is a discip"
+  },
+  {
+    "ts": "2026-12-07T02:17:17.535105+00:00",
+    "slot": "morning",
+    "topic": null,
+    "post_type": "look_forward",
+    "tags": [
+      "racism",
+      "procurement_scandal"
+    ],
+    "entry_link": null,
+    "brief_url": null,
+    "tweet_id": null,
+    "post": "I am watching racism, procurement scandal, technology, international signal in the wider Caribbean and the US this week — I expect narrative management — I demand receipts — dignity and law stay the measure."
   }
 ]
