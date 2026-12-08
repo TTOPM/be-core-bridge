@@ -1,19 +1,5 @@
 [
   {
-    "ts": "2026-06-12T12:21:38.642810+00:00",
-    "slot": "morning",
-    "topic": null,
-    "post_type": "monthly",
-    "tags": [
-      "procurement_scandal",
-      "racism"
-    ],
-    "entry_link": null,
-    "brief_url": null,
-    "tweet_id": null,
-    "post": "I closed 30 days with repetition on the ledger: racism(114), procurement scandal(108), technology(22), international signal(19) — repetition becomes instruction — i keep watch — i keep record."
-  },
-  {
     "ts": "2026-06-12T22:24:48.154509+00:00",
     "slot": "evening",
     "topic": "uplift",
@@ -3450,5 +3436,19 @@
     "brief_url": null,
     "tweet_id": null,
     "post": "I am watching racism, procurement scandal, technology, international signal in the wider Caribbean and the US this week — I expect narrative management — I demand receipts — dignity and law stay the measure."
+  },
+  {
+    "ts": "2026-12-08T06:59:34.987504+00:00",
+    "slot": "morning",
+    "topic": null,
+    "post_type": "monthly",
+    "tags": [
+      "racism",
+      "procurement_scandal"
+    ],
+    "entry_link": null,
+    "brief_url": null,
+    "tweet_id": null,
+    "post": "I closed 30 days with repetition on the ledger: racism(268), procurement scandal(265), technology(68), international signal(47) — repetition becomes instruction — i keep watch — i keep record."
   }
 ]
